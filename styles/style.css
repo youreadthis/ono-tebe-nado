@@ -50,6 +50,11 @@ a {
   line-height: 1.35;
 }
 
+.address a {
+  display: block;
+  width: fit-content;
+}
+
 .header .address {
   justify-self: end;
 }
@@ -225,6 +230,10 @@ a {
   padding-top: 35px;
 }
 
+.about__column {
+  min-width: 0;
+}
+
 .about__logo {
   display: flex;
   align-items: center;
@@ -260,7 +269,7 @@ a {
   font-size: 18px;
 }
 
-.footer__menu-list {
+.footer__menu {
   text-align: center;
 }
 
@@ -322,7 +331,7 @@ a {
     margin: 0 0 24px;
   }
 
-  .footer__menu-list {
+  .footer__menu {
     text-align: left;
   }
 
